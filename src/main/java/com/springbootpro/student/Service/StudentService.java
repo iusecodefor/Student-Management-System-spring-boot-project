@@ -24,7 +24,6 @@ public class StudentService {
         return repository.save(student);
     }
 
-
     //update
     public Student updateStudent(Long id, Student student){
         Optional<Student> studentOptional = repository.findById(id);
